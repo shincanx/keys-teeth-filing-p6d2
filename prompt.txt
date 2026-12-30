@@ -1,0 +1,5 @@
+Bounty slug: u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01
+Title: Teeth Are Not a Filing System
+Task: one-sentence excuse, keys speaking in first person, explaining why they locked themselves inside.
+Final sentence: At 8:26 you bit us to tell the house key from the bike key, so we locked ourselves in and left a note on the fridge: teeth are not a filing system.
+Deliverable: main.py (stdlib only) writes that exact sentence plus a newline to entry.txt inside MAKEFUN_OUTPUT_DIR (fallback ".").
